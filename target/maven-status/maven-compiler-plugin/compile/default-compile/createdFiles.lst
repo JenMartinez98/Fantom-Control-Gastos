@@ -1,0 +1,9 @@
+ar\com\controlgastos\modelo\Reporte.class
+ar\com\controlgastos\servicio\ImportadorCSV.class
+ar\com\controlgastos\servicio\AnalizadorPatrones.class
+ar\com\controlgastos\modelo\Gasto.class
+ar\com\controlgastos\modelo\Usuario.class
+ar\com\controlgastos\Fantom.class
+ar\com\controlgastos\servicio\ExportadorReporte.class
+ar\com\controlgastos\servicio\ImportadorCSV$ResultadoImportacion.class
+ar\com\controlgastos\servicio\DetectorGastosFantasma.class
